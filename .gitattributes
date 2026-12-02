@@ -1,0 +1,7 @@
+# Keep model files byte-for-byte.
+init/** -text
+plotting/**/*.txt -text
+plotting/**/*.npz -text
+plotting/**/mode.t3c -text
+*.md text eol=lf
+*.json text eol=lf
